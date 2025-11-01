@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: phenotyping-dashboard
+    env: docker
+    plan: free
+    autoDeploy: true
